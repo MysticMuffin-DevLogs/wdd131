@@ -26,13 +26,16 @@ body {
 h1 {
   color: var(--highlight);
 }
+
 h2,
 h3 {
   color: var(--accent);
 }
+
 a {
   color: var(--link);
 }
+
 img {
   max-width: 100%;
   height: auto;
@@ -67,9 +70,11 @@ header {
   font-size: 1.5rem;
   cursor: pointer;
 }
+
 #menu::before {
   content: "☰";
 }
+
 #menu.open::before {
   content: "✕";
 }
@@ -78,19 +83,23 @@ nav {
   display: none;
   flex-basis: 100%;
 }
+
 nav.open {
   display: block;
 }
+
 nav ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
+
 nav a {
   display: block;
   padding: 0.75rem 0.5rem;
   text-decoration: none;
 }
+
 nav a:hover,
 nav a.active {
   color: var(--highlight);
@@ -109,25 +118,20 @@ main {
   background-color: var(--panel);
 }
 
-footer {
-  padding: 1rem;
-  background-color: var(--panel);
-  font-size: 0.875rem;
-  text-align: center;
-}
-footer p {
-  margin: 0.25rem 0;
-}
-
 .button {
   display: inline-block;
   padding: 0.75rem 1.25rem;
+  border: none;
   border-radius: var(--radius);
   background-color: var(--accent);
   color: var(--bg);
+  font-family: inherit;
+  font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
 }
+
 .button:hover {
   background-color: var(--link);
 }
@@ -144,24 +148,141 @@ footer p {
 .cards {
   margin-bottom: 1.5rem;
 }
+
 .cards .card {
   margin-bottom: 0;
 }
+
 .hero img,
 .tip img {
   border-radius: var(--radius);
+}
+
+fieldset {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 1px solid var(--header);
+  border-radius: var(--radius);
+}
+
+legend {
+  padding: 0 0.5rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+input,
+select {
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.6rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background-color: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--highlight);
+}
+
+form .button {
+  margin-top: 1rem;
+}
+
+.tracker {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+}
+
+.tracker .card {
+  margin-bottom: 0;
+}
+
+#expense-list,
+.category-totals {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#expense-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--bg);
+}
+
+.expense-meta {
+  display: block;
+  color: var(--link);
+  font-size: 0.8rem;
+}
+
+.delete {
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--link);
+  border-radius: var(--radius);
+  background: none;
+  color: var(--link);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.warning {
+  color: var(--highlight);
+  font-weight: 600;
+}
+
+footer {
+  padding: 1rem;
+  background-color: var(--panel);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0.25rem 0;
 }
 
 @media (min-width: 48rem) {
   #menu {
     display: none;
   }
+
   nav {
     display: block;
     flex-basis: auto;
   }
+
   nav ul {
     display: flex;
     gap: 1rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tip {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .tracker {
+    grid-template-columns: 1fr 1fr;
   }
 }

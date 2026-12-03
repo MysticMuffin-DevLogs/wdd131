@@ -6,9 +6,9 @@
     <meta name="author" content="Daniel McKenna" />
     <meta
       name="description"
-      content="Family Budget helps young families build a monthly budget, track weekly spending, and stay on top of bills."
+      content="Practical budgeting tips for young families with small children, plus a free monthly budget template you can use with your spouse."
     />
-    <title>Family Budget | Simple Budgeting for Young Families</title>
+    <title>Budget Tips | Family Budget</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -31,16 +31,135 @@
       ></button>
       <nav id="nav">
         <ul>
-          <li>
-            <a href="index.html" class="active" aria-current="page">Home</a>
-          </li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="budget.html">Budget Tracker</a></li>
-          <li><a href="tips.html">Tips</a></li>
+          <li>
+            <a href="tips.html" class="active" aria-current="page">Tips</a>
+          </li>
         </ul>
       </nav>
     </header>
 
-    <main></main>
+    <main>
+      <h1>Budget Tips for Young Families</h1>
+      <p>
+        A new baby changes everything, including your bank account. These six
+        habits help young families stay in control of their money without
+        spending hours on it.
+      </p>
+
+      <section class="cards">
+        <article class="card">
+          <h2>Start With Take-Home Pay</h2>
+          <p>
+            Build your budget from the money that actually lands in your account
+            after taxes, insurance, and retirement savings, not from your
+            salary. Log each paycheck as Income in the Budget Tracker.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Build a Starter Emergency Fund</h2>
+          <p>
+            Babies bring surprise costs: a sick visit, a broken car seat, a
+            missed shift. Set aside a small starter fund first so one surprise
+            does not end up on a credit card.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Give Baby Costs Their Own Category</h2>
+          <p>
+            Diapers, wipes, and formula add up fast. Track them under Baby &amp;
+            Kids so you can see the real monthly cost, then save with bulk packs
+            or subscriptions.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Check In Every Week</h2>
+          <p>
+            Pick a short weekly money check, such as Sunday night after the kids
+            are asleep. Ten minutes a week catches overspending while there is
+            still time to adjust.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Line Up Bills With Paydays</h2>
+          <p>
+            Write down every bill and its due date. Ask providers to move due
+            dates closer to your paydays so money is in the account before each
+            bill is due.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Budget a Little Fun</h2>
+          <p>
+            A budget with no room for a date night or a treat is hard to keep. A
+            small Fun category makes the plan something you both can stick with.
+          </p>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>Get the Free Monthly Budget Template</h2>
+        <p>
+          Sign up for a simple monthly budget template that you and your spouse
+          can fill out together.
+        </p>
+        <form action="thanks.html" method="get">
+          <fieldset>
+            <legend>Your Information</legend>
+            <label for="first-name">First name</label>
+            <input
+              type="text"
+              id="first-name"
+              name="firstName"
+              autocomplete="given-name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="household">Household size</label>
+            <select id="household" name="household" required>
+              <option value="">Choose one</option>
+              <option value="2">2 people</option>
+              <option value="3">3 people</option>
+              <option value="4">4 people</option>
+              <option value="5+">5 or more people</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Template Format</legend>
+            <label class="choice">
+              <input
+                type="radio"
+                name="format"
+                value="Google Sheets"
+                required
+              />
+              Google Sheets
+            </label>
+            <label class="choice">
+              <input type="radio" name="format" value="Excel" />
+              Excel
+            </label>
+            <label class="choice">
+              <input type="radio" name="format" value="printable PDF" />
+              Printable PDF
+            </label>
+          </fieldset>
+
+          <button type="submit" class="button">Send My Template</button>
+        </form>
+      </section>
+    </main>
 
     <footer>
       <p>&copy; <span id="currentyear"></span> Daniel McKenna | WDD 131</p>

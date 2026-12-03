@@ -6,9 +6,9 @@
     <meta name="author" content="Daniel McKenna" />
     <meta
       name="description"
-      content="Family Budget helps young families build a monthly budget, track weekly spending, and stay on top of bills."
+      content="Thank you for signing up for the free Family Budget monthly budget template."
     />
-    <title>Family Budget | Simple Budgeting for Young Families</title>
+    <title>Thank You | Family Budget</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,6 +17,7 @@
     />
     <link rel="stylesheet" href="styles/main.css" />
     <script src="scripts/main.js" defer></script>
+    <script src="scripts/thanks.js" defer></script>
   </head>
   <body>
     <header>
@@ -31,16 +32,21 @@
       ></button>
       <nav id="nav">
         <ul>
-          <li>
-            <a href="index.html" class="active" aria-current="page">Home</a>
-          </li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="budget.html">Budget Tracker</a></li>
           <li><a href="tips.html">Tips</a></li>
         </ul>
       </nav>
     </header>
 
-    <main></main>
+    <main>
+      <section class="card">
+        <h1>Thank You!</h1>
+        <p id="thanks-message"></p>
+        <p id="signup-count"></p>
+        <a href="budget.html" class="button">Go to the Budget Tracker</a>
+      </section>
+    </main>
 
     <footer>
       <p>&copy; <span id="currentyear"></span> Daniel McKenna | WDD 131</p>
